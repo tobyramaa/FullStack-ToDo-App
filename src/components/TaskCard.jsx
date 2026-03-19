@@ -1,4 +1,3 @@
-// components/TaskCard.jsx
 import React from "react";
 
 const TrashIcon = () => (

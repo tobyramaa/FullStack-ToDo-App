@@ -1,4 +1,3 @@
-// App.jsx — Root component
 import React, { useState, useEffect, useCallback } from "react";
 import LoginPage from "./pages/Loginpage";
 import TasksPage from "./pages/Taskspage";
@@ -9,7 +8,7 @@ const App = () => {
   const [user, setUser] = useState(null);
   const [token, setToken] = useState(null);
 
-  // Restore session on mount
+  
   useEffect(() => {
     const session = restoreSession();
     if (session) {
@@ -18,7 +17,7 @@ const App = () => {
     }
   }, []);
 
-  // Auto-logout when token expires
+  
   useEffect(() => {
     if (!token) return;
     const userData = parseToken(token);

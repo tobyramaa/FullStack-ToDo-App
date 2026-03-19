@@ -1,4 +1,4 @@
-// services/auth.js — Mock authentication service
+
 
 const MOCK_USERS = [
   { email: "user@example.com", password: "password123", name: "Alex Johnson" },
@@ -6,8 +6,7 @@ const MOCK_USERS = [
 ];
 
 const TOKEN_KEY = "todo_token";
-const SESSION_DURATION = 3600000; // 1 hour
-
+const SESSION_DURATION = 3600000; 
 export const generateToken = (user) => {
   const payload = {
     email: user.email,

@@ -1,4 +1,3 @@
-// components/Navbar.jsx
 import React from "react";
 
 const Navbar = ({ userName, onLogout }) => (

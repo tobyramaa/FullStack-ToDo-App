@@ -1,4 +1,3 @@
-// pages/LoginPage.jsx
 import React, { useState } from "react";
 import InputField from "../components/InputField";
 import { login } from "../services/auth";

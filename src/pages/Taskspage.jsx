@@ -1,4 +1,3 @@
-// pages/TasksPage.jsx
 import React, { useState, useEffect, useMemo } from "react";
 import Navbar from "../components/Navbar";
 import InputField from "../components/InputField";
@@ -21,7 +20,7 @@ const TasksPage = ({ user, token, onLogout }) => {
   const [sort, setSort] = useState("newest");
   const [page, setPage] = useState(1);
 
-  // Fetch tasks on mount
+  
   useEffect(() => {
     const load = async () => {
       setLoading(true);
@@ -38,10 +37,8 @@ const TasksPage = ({ user, token, onLogout }) => {
     load();
   }, [token]);
 
-  // Reset page on filter/search/sort change
   useEffect(() => { setPage(1); }, [filter, search, sort]);
 
-  // Derived task list
   const processedTasks = useMemo(() => {
     let result = [...tasks];
     if (filter === "Completed") result = result.filter((t) => t.completed);

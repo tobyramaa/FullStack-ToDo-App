@@ -1,11 +1,10 @@
-// components/FilterBar.jsx
 import React from "react";
 
 const FILTERS = ["All", "Pending", "Completed"];
 
 const FilterBar = ({ filter, setFilter, search, setSearch, sort, setSort }) => (
   <div className="flex flex-col gap-3">
-    {/* Search */}
+   
     <div className="relative">
       <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-sm pointer-events-none">🔍</span>
       <input
@@ -25,7 +24,6 @@ const FilterBar = ({ filter, setFilter, search, setSearch, sort, setSort }) => (
       )}
     </div>
 
-    {/* Filter pills + Sort */}
     <div className="flex items-center justify-between gap-2 flex-wrap">
       <div className="flex gap-2">
         {FILTERS.map((f) => (
